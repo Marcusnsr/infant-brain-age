@@ -1,0 +1,36 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+env/
+venv/
+
+# Subject-level data (not shared publicly)
+code/datasets/
+code/data_processed/
+code/TBV/
+code/labels.csv
+labels.csv
+
+# Weights & Biases run logs
+code/wandb/
+wandb/
+
+# Generated pipeline outputs (reproduce with the scripts in code/)
+code/cp_results/
+code/cp_results_corrected/
+code/interpretability_outputs/
+code/plots/
+code/logs/
+
+# Per-subject result exports
+**/cp_inference_results.csv
+**/cp_per_subject_summary.csv
